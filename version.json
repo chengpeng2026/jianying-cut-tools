@@ -1,9 +1,9 @@
 {
-    "version":  "v1.0.0",
-    "tag":  "v1.0.0",
-    "zip_url":  "https://github.com/chengpeng2026/jianying-cut-tools/releases/download/v1.0.0/JianyingCutTools.zip",
-    "size":  89583026,
-    "sha256":  "7e7d18ffe4e203b7e20a83f423cf130fe0255dc081164b7c7e80f547eaaee0c9",
-    "api_latest":  "https://api.github.com/repos/chengpeng2026/jianying-cut-tools/releases/latest",
-    "updated":  "2026-12-23"
+    "version": "v1.1.2",
+    "tag": "v1.1.2",
+    "zip_url": "https://github.com/chengpeng2026/jianying-cut-tools/releases/download/v1.1.2/JianyingCutTools.zip",
+    "size": 80067830,
+    "sha256": "54bf8345814586421efcfb668c379e91118b4c031bb32a10ac4e6b18ed78e6ea",
+    "api_latest": "https://api.github.com/repos/chengpeng2026/jianying-cut-tools/releases/latest",
+    "updated": "2026-12-26"
 }
